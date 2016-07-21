@@ -84,7 +84,7 @@ int n = 10;
 int n = -2147483648;
 // -n: -2147483648
 ```
-仕様書によると
+[仕様書](http://docs.oracle.com/javase/specs/jls/se8/html/jls-15.html#jls-15.15.4)によると
 > -x equals (~x)+1
 
 * `~` は bit 反転演算子
