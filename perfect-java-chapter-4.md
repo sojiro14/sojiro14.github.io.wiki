@@ -108,11 +108,11 @@ StringBuilder sb = null;
 
 | method | description |
 | ------ | ----------- |
-| equals | 引数のどちらかが `null` でも使える比較 |
-| toString | `null` の場合の文字列を指定可能 |
-| isNull | 引数が `null` のとき真 |
-| notNull | 引数が `null` でないとき真 |
-| requireNonNull | 引数が `null` だと即座に `NullPointerException` |
+| `equals` | 引数のどちらかが `null` でも使える比較 |
+| `toString` | `null` の場合の文字列を指定可能 |
+| `isNull` | 引数が `null` のとき真 |
+| `notNull` | 引数が `null` でないとき真 |
+| `requireNonNull` | 引数が `null` だと即座に `NullPointerException` |
 
 ### Optional型
 * `Optional` 型は任意のオブジェクトをくるんで `null` かもしれない状態を表現する
@@ -183,13 +183,17 @@ int len = sb.append("012").append("345").length();
 ### 変数のスコープ
 #### ローカル変数
 * 変数を宣言した行からメソッドもしくはコンストラクタが終わるまで
+
 #### ブロックスコープ
 * `{}` で囲ったブロックに閉じたスコープ
 * 変数を宣言した行からブロックが終わるまで
+
 #### シャドーイング
 * 同一のスコープ内で同じ変数を2度以上宣言
+
 #### パラメータ変数のスコープ
 * メソッド及びコンストラクタの中
+
 #### フィールド変数のスコープ
 * フィールド変数のスコープはクラス内
 * 宣言した行の位置は無関係
