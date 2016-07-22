@@ -177,8 +177,8 @@ int len = sb.append("012").append("345").length();
 | 参照型 | `null`      |
 | `boolean` | `false`  |
 | `char` | "¥u0000"    |
-| `byte`, `short`, `int`, Logn | 0 |
-| `float`, `double` | `+0.0` |
+| `byte`, `short`, `int`, `Long` | 0 |
+| `float`, `double` | +0.0 |
 
 ### 変数のスコープ
 #### ローカル変数
