@@ -105,6 +105,7 @@ StringBuilder sb = null;
 #### nullチェック
 * 参照先がなく、 `null` をもつ参照型変数にたいする演算は `NullPointerException`
 * `Object` クラスに `null` をチェックするためのメソッドがある
+
 | method | description |
 | ------ | ----------- |
 | equals | 引数のどちらかが `null` でも使える比較 |
