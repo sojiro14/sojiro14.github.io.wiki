@@ -115,3 +115,42 @@ StringBuilder sb = null;
 | requireNonNull | 引数が `null` だと即座に `NullPointerException` |
 
 ### Optional型
+* `Optional` 型は任意のオブジェクトをくるんで `null` かもしれない状態を表現する
+* 基本型変数のための `Optional` 型として以下の 3 つがある
+    * `OptionalInt`
+    * `OptionalLong`
+    * `OptionalDouble`
+* `Optional` オブジェクトは `of` または `ofNullable` メソッドを使って任意のオブジェクトから生成できる
+```java
+StringBuilder sb;
+Optional<StringBuilder> osb = Optional.of(sb);
+// or
+// Oprional<StringBuilder> osb = Optional.ofNullable(sb);
+```
+* `get` メソッドで `Optional` オブジェクトでくるんだオブジェクトを取得
+```java
+Optional<StringBuilder> osb;
+StringBuilder sb = osb.get();
+```
+* くるんだオブジェクトが `null` でなければそのまま呼び出し、 `null` であれば引数のオブジェクトを返す例
+```java
+StringBuilder sb = osb.orElse(new StringBuilder("none"));
+```
+
+### 変数を介さないオブジェクトの操作
+* 変数に参照を格納しなくてもオブジェクトを操作できる
+```java
+int len = new StringBuilder("012").length();
+```
+* 文字列リテラルでも
+```java
+int len = "abc".length();
+```
+* ドット演算子でメソッド呼び出しをつなげることをメソッドチェインという
+```java
+StringBuilder sb = new StringBuilder();
+int len = sb.append("012").append("345").length();
+// len: 6
+```
+
+## 変数と型
