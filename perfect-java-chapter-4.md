@@ -96,3 +96,21 @@ int K = i;
 // k: 42
 ```
 
+### null参照
+* `null` は「何も参照していない」ということを表す
+```java
+StringBuilder sb = null;
+```
+
+#### nullチェック
+* 参照先がなく、 `null` をもつ参照型変数にたいする演算は `NullPointerException`
+* `Object` クラスに `null` をチェックするためのメソッドがある
+| method | description |
+| ------ | ----------- |
+| equals | 引数のどちらかが `null` でも使える比較 |
+| toString | `null` の場合の文字列を指定可能 |
+| isNull | 引数が `null` のとき真 |
+| notNull | 引数が `null` でないとき真 |
+| requireNonNull | 引数が `null` だと即座に `NullPointerException` |
+
+### Optional型
