@@ -1,7 +1,9 @@
-Android Studio で以下のようなエラーが出た
+Android Studio で GAE に乗せるアプリを開発しているとき、ローカルで立ち上げようとすると以下のようなエラーが出た
 
+```
 Could not open the requested socket: Address already in use
 Try overriding --address and/or --port.
+```
 
 Run → Edit Configurations... で使っている port 確認
 
