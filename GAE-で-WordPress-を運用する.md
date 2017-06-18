@@ -4,6 +4,8 @@
 ### GCP プロジェクトの作成
 GCP に WordPress 用のプロジェクトを作成する
 
+### DB の setup
+
 ### Composer のインストール
 
 php -v
