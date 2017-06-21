@@ -41,7 +41,7 @@ $ gcloud auth login
 $ gcloud config set project YOUR_PROJECT_NAME
 ```
 
-アクセス権更新
+GCS のアクセス権更新
 ```bash
 $ gsutil defacl ch -u AllUsers:R gs://YOUR_PROJECT_NAME.appspot.com
 ```
